@@ -4,7 +4,7 @@
 
 Weekly archive of DALI lighting-control industry reviews.
 
-**在线阅读 / Read online:** https://daliweekly.opendali.org/
+**在线阅读 / Read online:** https://weekly.opendali.org/
 
 ## 结构
 
