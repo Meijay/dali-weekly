@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head><meta charset="UTF-8"><title>DALI 行业周评（2026-11-09 ~ 2026-11-16）：数据型 D4i 悄悄成了主流</title></head>
+<body style="margin:0;padding:0;background-color:#FAF9F5;color:#3D3D3A;font-family:Georgia,'Times New Roman','PingFang SC','Microsoft YaHei',serif;font-size:16px;line-height:1.85;">
+<div style="max-width:720px;margin:0 auto;padding:18px 24px 0 24px;font-size:14px;"><a href="index.html" style="color:#A9583E;text-decoration:none;">← DALI 行业周评 · 存档首页</a></div>
+
+<div style="max-width:720px;margin:0 auto;padding:36px 24px 48px 24px;">
+<h1 style="text-align:center;font-size:26px;line-height:1.5;margin:8px 0 6px 0;color:#3D3D3A;">DALI 行业周评（2026-11-09 ~ 2026-11-16）<br>数据型 D4i 悄悄成了主流</h1>
+<p style="text-align:center;color:#A9583E;font-size:14px;margin:0 0 24px 0;">2026-11-16 期 · 大力哥谈 DALI</p>
+<img src="images/cover-2026-11-16.jpg" style="width:100%;display:block;border-radius:6px;" alt="封面">
+<div style="background-color:#F5F0E8;border-left:4px solid #CC785C;padding:16px 20px;border-radius:0 6px 6px 0;margin:0 0 28px 0;">
+<p style="margin:0;">本期为 2026-11-16 期。观察窗口 11 月 9 日至 11 月 16 日：本周没有联盟级的大发布，但有一组值得细读的认证数据——在 DALI Alliance 数据库里 5,653 款认证驱动器中，仅数据型（Parts 251–253）已经占到新认证的 43%，约为完整 D4i 的四倍。与此同时，Signify Dynalite 把 Hue 原生接入推到住宅场景，新西兰一栋市政大楼用 DALI-2 + DALI+ 混合系统把照明能耗打下来 73%，德国一座 23,000 平方米的新仓库则用 DALI 跑完了整套物流照明。另外提醒一句：本周流传的“DALI 与蓝牙 NLC（联网照明控制）网关认证规范正式发布”是 2025 年 12 月 22 日的旧闻，Casambi 转发的泛雅典体育场 DT8 可调白光案例也是 2021 年落成的旧项目，看到转发时留意日期。</p>
+</div>
+
+<h2 style="font-size:20px;border-bottom:2px solid #E6DFD8;padding-bottom:8px;margin-top:36px;">一、D4i 认证数据揭底：仅数据型驱动器已占新认证 43%</h2>
+<img src="images/item-d4i-data-2026-11-16.jpg" style="width:100%;display:block;border-radius:6px;" alt="D4i 认证数据">
+<p>11 月 10 日，Hendy Cheung 在 LinkedIn 上发布了他基于 DALI Alliance（DALI 联盟，数字可寻址照明接口联盟）认证数据库的统计：2017 年 9 月至 2026 年 11 月，共有 5,653 款 DALI-2 / D4i 认证 LED 驱动器入库，其中标准 DALI-2 占 51%，仅数据型（Parts 251–253，即只实现灯具数据、能耗数据与诊断数据上报，不满足完整 D4i 全部要求）占 30%，完整 D4i 占 7%，完整 D4i + AUX（辅助电源）占 8%。仅数据型的数量从 2019 年的 17 款增长到 2025 年的 555 款；2024 至 2026 年间，仅数据型占新认证的 43%，约为完整 D4i 的四倍。作者同时提醒，DALI-2、D4i、D4i + AUX 三者不可互换，进口商与楼宇管理系统（BMS）专业人士选型时须核对认证类型。</p>
+<div style="background-color:#F5F0E8;border-left:4px solid #CC785C;padding:16px 20px;border-radius:0 6px 6px 0;margin:20px 0;">
+<p style="margin:0 0 8px 0;color:#A9583E;font-weight:bold;">大力哥锐评</p>
+<p style="margin:0;">这组数字是我这周看到最值得记下来的东西，因为它讲的不是哪家厂商的新品，而是整个市场在用认证投票。D4i 当初的卖点是一整套：灯具数据、能耗上报、诊断维护，再加总线电源这些硬件要求。但市场现在的选择很诚实——大家要的是数据通道本身，而不是全套 D4i。仅数据型从 2019 年的 17 款涨到 2025 年的 555 款，2024 年之后的新认证里占到 43%，这个斜率说明，驱动器厂商和灯具厂已经把“先把数据接出来”当成了优先级最高的动作，完整 D4i 反而成了少数派。我理解这个选择：对大多数项目来说，能耗数据和诊断数据进楼宇系统、进资产管理，这件事的回报是立刻能算出来的；而完整 D4i 附加的硬件成本，在很多灯具上未必收得回来。但这件事也有另一面，我要提醒一句：认证类型一多，采购文件里只写“D4i”三个字就不再够用。标准 DALI-2、仅数据型、完整 D4i、D4i + AUX 是四种不同的东西，混着写进标书，验收时一定扯皮。我的建议是，写标书就写死 Part 号——要数据就写 Parts 251–253，要完整 D4i 就写全套，别留模糊空间。另外一个值得跟进的点是，这组数据和上个月 TALQ（智慧城市应用层协议组织）那两条新的 DALI D4i TALQ Zhaga Profile 是同一条线：户外数据链真正消费的也是灯具数据，数据型驱动器够不够用、字段过不过得去，下一期可以接着看。</p>
+</div>
+
+<h2 style="font-size:20px;border-bottom:2px solid #E6DFD8;padding-bottom:8px;margin-top:36px;">二、Dynalite 原生接入 Hue：有线 DALI 管功能，无线 Hue 管氛围</h2>
+<img src="images/item-dynalite-hue-2026-11-16.jpg" style="width:100%;display:block;border-radius:6px;" alt="Dynalite 住宅应用">
+<p style="text-align:center;color:#888;font-size:13px;margin:8px 0 16px 0;">图源：Dynalite 住宅应用页面配图（Pala 住宅项目夜景）</p>
+<p>11 月 9 日，Signify（昕诺飞）旗下 Dynalite 在住宅应用页面上进一步明确：Hue 灯具、灯带无需单独的 Hue 网桥、App 或账号，即可直连 Dynalite 网关；功能照明继续走有线 DALI，装饰照明走无线 Hue，整套照明作为一个系统统一控制。这项能力的底子是 10 月 7 日 Dynalite“无弦”（No Strings Attached）发布会上推出的混合无线扩展——平台新增 Zigbee 3.0（紫蜂无线协议）支持，Hue、飞利浦、Super Modular、MyCreation、MasterConnect 等 Signify 自有品牌及第三方 Zigbee 3.0 设备均可接入；无线输出设备当时即可使用，无线输入设备（传感器、面板）按当时计划于 11 月发布。</p>
+<div style="background-color:#F5F0E8;border-left:4px solid #CC785C;padding:16px 20px;border-radius:0 6px 6px 0;margin:20px 0;">
+<p style="margin:0 0 8px 0;color:#A9583E;font-weight:bold;">大力哥锐评</p>
+<p style="margin:0;">这条消息我愿意放在第二位，因为它把上期周评里还在讨论层面的“混合组网”落到了一个具体产品组合上：DALI 管功能照明，Hue 管装饰照明。分工本身很合理——功能照明要的是稳定、可维护、有诊断，DALI 有线是正解；装饰照明要的是氛围、色彩和随手可调，Hue 的无线与消费端体验是正解。Dynalite 这一步真正有价值的地方，是把 Hue 从“要另配一个网桥、另下一个 App 的外人”变成了系统里的原生一员，调试和场景可以一次做完。但我也要说一句保留意见：两套系统拼在一起，责任边界要先写清楚。Hue 的 Mesh（网状网络）出问题、固件升级、App 账号归属，这些事归谁管？演示的时候都好用，售后的时候最容易互相推。另外要提醒一点时间线：10 月 7 日发布会上宣布的只是能力，11 月 9 日这次是住宅场景的落地表态，国内做高端住宅和酒店项目的同行可以把它当作一个选型选项去评估，但别把它读成“Dynalite 从此无线化”——有线 DALI 仍是它的骨干，无线是补位。这个定位如果拎得清，混合系统才好卖。</p>
+</div>
+
+<h2 style="font-size:20px;border-bottom:2px solid #E6DFD8;padding-bottom:8px;margin-top:36px;">三、但尼丁市议会市政大楼：DALI-2 + DALI+ 混合改造，照明能耗降 73%</h2>
+<img src="images/item-dunedin-2026-11-16.jpg" style="width:100%;display:block;border-radius:6px;" alt="但尼丁市政大楼">
+<p>新西兰但尼丁市议会市政大楼（十层办公楼）的照明改造案例于本周公开：项目采用新西兰最大规模的 BIOS（生物节律照明技术）节律照明部署，1,050 余盏灯具结合 zencontrol 的 DALI-2 与 DALI+（DALI 无线方案）混合系统，另有 125 盏 DALI 有线灯具、200 个多功能传感器、132 个智能旋钮开关与 10 块触屏；照度 320 lux，照明能耗降低 73%；传感器数据经 BACnet（楼宇自控网络协议）接入楼宇系统，市长楼层以 DALI DT8 PWM（脉宽调制）驱动实现动态调色。这是一次带人居住的改造，有线与无线在同一个系统里混跑。</p>
+<div style="background-color:#F5F0E8;border-left:4px solid #CC785C;padding:16px 20px;border-radius:0 6px 6px 0;margin:20px 0;">
+<p style="margin:0 0 8px 0;color:#A9583E;font-weight:bold;">大力哥锐评</p>
+<p style="margin:0;">这个案例我看重两点。第一，它是混合系统最体面的落地场景：带人居住的改造，没法大面积重新布线，DALI-2 有线保住骨干、DALI+ 无线补上难布线的区域，这个组合比“全有线”或“全无线”的口号都更接近工程现实。第二，73% 这个数字要拆开看：它是 LED 换灯加控制策略一起算出来的综合结果，不是控制系统单独的功劳，抄作业的时候别只抄一半。真正值得抄的，是它把照明系统同时当成了两样东西——一是节律照明，色温跟着人的作息走；二是楼宇的数据源，200 个多功能传感器把二氧化碳、温湿度、照度这些数据经 BACnet 送进楼宇系统，连档案室的湿度都管起来了。灯从“照明设备”变成“建筑感知层”，这才是这套系统十年后的价值。国内做既有公共建筑改造的同行，可以把这个案例当作混合方案的参考样本。</p>
+</div>
+
+<h2 style="font-size:20px;border-bottom:2px solid #E6DFD8;padding-bottom:8px;margin-top:36px;">四、TRILUX 为 OBO Bettermann 新中央仓库交付 DALI 照明方案</h2>
+<img src="images/item-trilux-2026-11-16.jpg" style="width:100%;display:block;border-radius:6px;" alt="OBO Bettermann 新中央仓库">
+<p style="text-align:center;color:#888;font-size:13px;margin:8px 0 16px 0;">图源：A1 Lighting Magazine 报道配图（OBO Bettermann 新中央仓库现场）</p>
+<p>11 月 11 日，A1 Lighting Magazine 报道，TRILUX（创来仕，德国照明厂商）为德国门登 OBO Bettermann（欧博贝特曼，电气安装系统厂商）新建的 23,000 平方米中央仓库交付智能照明方案：约 4 公里 E-Line Pro 连续排灯、850 个光点，全部灯具经 DALI 接入 LiveLink Premium 灯光管理系统，联动日光与人员存在传感器，并经 KNX（楼宇自控总线协议）网关接入楼宇管理系统；另含 1,200 平方米办公区与户外照明及集成应急照明。</p>
+<div style="background-color:#F5F0E8;border-left:4px solid #CC785C;padding:16px 20px;border-radius:0 6px 6px 0;margin:20px 0;">
+<p style="margin:0 0 8px 0;color:#A9583E;font-weight:bold;">大力哥锐评</p>
+<p style="margin:0;">仓库和物流中心这类项目，DALI 的打法一向很实在：高棚灯要分区、要感应、要日光联动，还要跟楼宇系统打通。TRILUX 这套方案的亮点不在单品，而在链路完整——DALI 管灯、KNX 网关管上楼，应急照明也收进同一套连续排灯里。对国内做工业与物流项目的同行来说，这个案例的参考价值在于，它证明了 DALI 在高大空间里不是“办公室专属”，850 个光点、4 公里灯带照样跑得下来。</p>
+</div>
+
+<h2 style="font-size:20px;border-bottom:2px solid #E6DFD8;padding-bottom:8px;margin-top:36px;">五、DALI Lighting Awards 2027 报名进行中，截止 2027 年 1 月 8 日</h2>
+<img src="images/item-awards-2026-11-16.jpg" style="width:100%;display:block;border-radius:6px;" alt="DALI Lighting Awards 2027">
+<p>2027 年度 DALI Lighting Awards（DALI 照明奖）已于 9 月 25 日开启报名，DALI Alliance 本周再次发帖提醒，截止日期为 2027 年 1 月 8 日，免费参赛、可多投。奖项分七个应用类与七个创新类，创新类新增“DALI+ 或网关最佳应用”（Parts 341 与 342，含 Thread 与蓝牙）；获奖者将于 2027 年 2 月 23–24 日在荷兰乌得勒支举行的 DALI 27——首个全球级 DALI 峰会 + 博览会——上揭晓。另需留意：联盟官网同一页面的参评项目时间窗口有两处不同表述（一处为 2024 年 1 月至 2026 年 12 月，另一处为 2024 年 1 月至 2026 年 1 月），报名以官方澄清口径为准。</p>
+<div style="background-color:#F5F0E8;border-left:4px solid #CC785C;padding:16px 20px;border-radius:0 6px 6px 0;margin:20px 0;">
+<p style="margin:0 0 8px 0;color:#A9583E;font-weight:bold;">大力哥锐评</p>
+<p style="margin:0;">报名的消息本身不算新闻，真正值得留意的是新增的那个创新类——“DALI+ 或网关最佳应用”。联盟把奖项的指挥棒指向无线与网关，意思很明白：明年讲故事的主角不只是调光做得好的项目，还有把 DALI 接进无线生态的项目。国内手头有 2024 至 2026 年间完成的 DALI 项目的团队，可以看一眼自己的项目够不够格；另外报名之前先把官网那个时间窗口的表述差异问清楚，别临门一脚被资格问题卡住。</p>
+</div>
+
+<h2 style="font-size:20px;border-bottom:2px solid #E6DFD8;padding-bottom:8px;margin-top:36px;">六、认证线：eldoLED 驱动获 DALI-2 认证，Flashnet 城市照明系统过 TALQ 2.7.1 再认证</h2>
+<img src="images/item-certification-2026-11-16.jpg" style="width:100%;display:block;border-radius:6px;" alt="DALI D4i TALQ Zhaga 协同示意">
+<p style="text-align:center;color:#888;font-size:13px;margin:8px 0 16px 0;">图源：TALQ Consortium 官网关联标准页面配图（DALI D4i TALQ Zhaga 协同示意图）</p>
+<p>认证线本周有两条。eldoLED 宣布 DUALdrive 30W 紧凑型驱动器获 DALI-2 认证，新增侧进线配置与内置 DALI 总线电源，适用于紧凑建筑灯具和筒灯，可简化可调白光系统架构、减少组件数量。Flashnet 宣布 inteliLIGHT 城市照明管理系统按最新 TALQ Smart City Protocol（智慧城市协议）2.7.1 完成再认证，认证于 2026 年 10 月 27 日签发，新增 Lighting Asset Management（照明资产管理）与 Cabinet Control（配电箱控制）两个 Profile（应用规范），通过 100 余项测试；此前其 IoT Platform 网关已于 2026 年 10 月 15 日获同版认证。</p>
+<div style="background-color:#F5F0E8;border-left:4px solid #CC785C;padding:16px 20px;border-radius:0 6px 6px 0;margin:20px 0;">
+<p style="margin:0 0 8px 0;color:#A9583E;font-weight:bold;">大力哥锐评</p>
+<p style="margin:0;">这两条都不大，但合起来看就是本周认证线的常态：元器件层和系统层同时在往前走。驱动器这边，内置总线电源是个小改进，省的是实实在在的组件和接线；城市照明那边，TALQ 2.7.1 加上两个新 Profile，延续的是 10 月底那条 DALI D4i TALQ Zhaga 认证线。对买方来说，我的建议始终是同一句：认准认证清单和证书编号，别只看宣传页上的“D4i”或“TALQ”几个字。</p>
+</div>
+
+<hr style="border:none;border-top:1px solid #E6DFD8;margin:36px 0 20px 0;">
+<h2 style="font-size:20px;">下周看点</h2>
+<p>LiGHT26 将于 11 月 18–19 日在伦敦 Business Design Centre 开幕，DALI Alliance 在 Associations Lounge（协会休息区）设展，联盟主席 Paul Drosihn 与市场经理 Peter Coleman 将到场，围绕 DALI-2、D4i 与 DALI+ 现场答疑，Casambi 也将携 Evolution X 等方案参展，会后看联盟有无新的认证或产品消息放出；11 月 24–26 日马德里 Matelec 2026 上，Jung 将展出 DALI-2 照明控制方案。</p>
+
+<h2 style="font-size:20px;margin-top:36px;">消息来源</h2>
+<ul style="padding-left:20px;">
+<li>Hendy Cheung 对 DALI Alliance 认证数据库的分析（LinkedIn，2026-11-10；帖子本身无外链，未能取得永久链接，仅以账号与发布时间定位）</li>
+<li><a href="https://www.signify.com/global/our-company/news/press-releases/2026/20261019-signify-dynalite-extends-performance-with-hybrid-wireless-control" style="color:#A9583E;">Signify Dynalite 混合无线控制发布（2026-10-07）</a></li>
+<li><a href="https://dynalite.com/application/residential/" style="color:#A9583E;">Dynalite 住宅应用页面（Hue 原生接入）</a></li>
+<li><a href="https://www.intelligentenvironments.co.nz/lighting-control-case-studies/dunedin-city-council-civic-building/" style="color:#A9583E;">但尼丁市议会市政大楼改造案例</a></li>
+<li><a href="https://www.a1lightingmagazine.com/latest-news/trilux-delivers-smart-lighting-for-obo-bettermanns-new-central-warehouse/" style="color:#A9583E;">TRILUX 为 OBO Bettermann 新中央仓库交付 DALI 方案（A1 Lighting Magazine，2026-11-11）</a></li>
+<li><a href="https://www.dali-alliance.org/awards27.html" style="color:#A9583E;">DALI Lighting Awards 2027 报名页面</a></li>
+<li><a href="https://www.awardwatch.net/competitions/dali-lighting-awards-2027" style="color:#A9583E;">DALI Lighting Awards 2027 截止日期（AwardWatch）</a></li>
+<li><a href="https://solutions.acuitybrands.com/whats-new-eldoled/dualdrive-30w-indoor-compact-dali-2-certified-now-also-available-with-side-feed-configuration-and-integral-dali-bus-power-supply" style="color:#A9583E;">eldoLED DUALdrive 30W 获 DALI-2 认证</a></li>
+<li><a href="https://flashnet-us.com/intelilight-cms-re-certified-to-the-latest-talq-specification-version-2-7-1/" style="color:#A9583E;">Flashnet inteliLIGHT CMS 获 TALQ 2.7.1 再认证（2026-11-10）</a></li>
+<li><a href="https://www.talq-consortium.org/1-benefits-for-smart-cities/affiliated-standards.html" style="color:#A9583E;">TALQ / DALI / Zhaga 关联标准页面</a></li>
+<li><a href="https://edisonreport.com/2025/12/02/dali-alliance-launches-test-and-certification-specifications-for-wireless-to-dali-gateways/" style="color:#A9583E;">核实说明——蓝牙 NLC 网关认证规范原文为 2025 年 12 月 22 日发布</a></li>
+<li><a href="https://casambi.com/projects/panathenaic-stadium-athens/" style="color:#A9583E;">泛雅典体育场项目（Casambi 官网）</a></li>
+</ul>
+</div>
+<div style="max-width:720px;margin:0 auto;padding:0 24px 40px 24px;"><hr style="border:none;border-top:1px solid #E6DFD8;margin:32px 0 16px 0;"><p style="font-size:13px;color:#8A8580;text-align:center;margin:0;">© 2026 大力哥谈 DALI · 本站内容以 CC BY-NC-ND 4.0 授权（署名—非商业性使用—禁止演绎）· <a href="index.html" style="color:#A9583E;text-decoration:none;">返回存档首页</a></p></div>
+</body>
+</html>
