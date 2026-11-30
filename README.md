@@ -4,11 +4,11 @@
 
 Weekly archive of DALI lighting-control industry reviews.
 
-**在线阅读 / Read online:** https://meijay.github.io/dali-weekly/
+**在线阅读 / Read online:** https://daliweekly.opendali.org/
 
 ## 结构
 
-- `index.html` — 存档首页（全部期次列表）
+- `index.html` — 存档首页（全部期次列表与每期目录）
 - `<YYYY-MM-DD>.html` — 每期正文页
 - `md/` — 每期 Markdown 成稿
 - `images/` — 题图
